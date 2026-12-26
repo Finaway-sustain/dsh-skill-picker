@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Skill Picker">
+  <defs>
+    <linearGradient id="bg" x1="8" y1="6" x2="56" y2="58" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#3949ab"/>
+      <stop offset="0.55" stop-color="#5b4bd6"/>
+      <stop offset="1" stop-color="#7a45cf"/>
+    </linearGradient>
+    <linearGradient id="shine" x1="22" y1="18" x2="44" y2="48" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#dfe4ff"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="url(#bg)"/>
+  <circle cx="50" cy="14" r="15" fill="#ffffff" opacity="0.08"/>
+  <circle cx="13" cy="54" r="16" fill="#0b0b2e" opacity="0.12"/>
+  <g transform="translate(13 13)">
+    <path d="M19 3.5 34.5 12 19 20.5 3.5 12 19 3.5Z" fill="url(#shine)"/>
+    <path d="M3.5 19.8 19 28.3l15.5-8.5" fill="none" stroke="#ffffff" stroke-opacity="0.82" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M3.5 27.4 19 35.9l15.5-8.5" fill="none" stroke="#ffffff" stroke-opacity="0.45" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="m28.2 2 1.5 4.1 4.1 1.5-4.1 1.5-1.5 4.1-1.5-4.1-4.1-1.5 4.1-1.5L28.2 2Z" fill="#ffffff"/>
+  </g>
+</svg>
