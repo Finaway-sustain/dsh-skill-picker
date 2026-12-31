@@ -1,5 +1,34 @@
 # Skill Picker
 
+## Codex for Windows · 技能选择器
+
+The Codex port lives in `plugins/skill-picker`. It opens a separate Tk window.
+The original DSH composer and sidebar integration is documented below.
+
+在仓库根目录用 PowerShell 安装，需要 Python 3.12+（含 Tk）和支持插件的 Codex CLI。
+
+```powershell
+python -m pip install PyYAML
+codex plugin marketplace add .
+codex plugin add skill-picker@finaway-tools
+codex plugin list -m finaway-tools --json
+```
+
+保留本地仓库作为插件来源。新建对话并输入“打开技能选择器”，也可在
+`$` 菜单搜索 `picker`。若没有出现，重启 Codex。直接运行窗口可用
+`python plugins/skill-picker/picker.py`。
+
+- 按 Ctrl+F 搜索名称、来源或描述，单击预览，双击复制调用词，再回到 Codex 按 Ctrl+V。
+- 列表读取个人目录、系统技能和各插件最近修改版本的本机缓存。缓存可能包含未启用的技能，
+  不包含当前项目专属技能。实际可调用项以 Codex 当前对话为准。
+- 仅从可信文件夹安装到 `~/.agents/skills`。同名目标会提示备份和替换。
+  `~/.agents/skills` 和 `$CODEX_HOME/skills`（默认 `~/.codex/skills`）
+  下的普通一级技能文件夹可以移除。移除和替换会把原文件夹移到对应 skills
+  目录旁的 `skill-picker-backups`，恢复时将备份移回原位置。系统和插件缓存只读。
+- 在仓库根目录运行 `python -B -m unittest discover -s tests -v` 验证，需要图形桌面。
+
+## DeepSeek Harness
+
 A DSH Web UI plugin with two related surfaces:
 
 - A **技能** button in the composer, for choosing a skill for the next message.
